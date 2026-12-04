@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3bekp/styles/communityIcon_a1sc94rahuob1.png",
     "items": [
         {
+            "id": "1yd1omv",
+            "url": "https://www.reddit.com/r/homeassistant/comments/1yd1omv/careful_what_you_use_ha_to_monitor_it_might_cost/",
+            "external_url": "https://i.redd.it/kqn0jr11em5i1.png",
+            "title": "Careful what you use HA to monitor. It might cost you.",
+            "content_html": "<p>Tl;dr - when you start poking around, you might find real and expensive problems.</p>\n\n<p>I decided to add leak sensors to HA - cool, that was easy. And since I have a well pump, it was easy enough to add a high power relay to shut-off the well if there&#39;s a leak. Hmmm.... this cool relay has power monitoring. I can use this to estimate water usage. Great!!!</p>\n\n<p>Soon discover I am using about 800 gallons per day (should be ~150 for my small family). Debug the math, check a few things... sure enough, the pump is running every 30 minutes even when we are asleep! Never even heard it.</p>\n\n<p>1000&#39;s of $$$ later, replaced leaking water line in my yard. Should probably replace the 20 year old pump and pressure tank too. Oh, and they hit an unmarked propane line when they were in there. </p>\n\n<p>Thanks HA --- I think? You really saved me from a problem I didn&#39;t know I had.</p><div><br></div><img src=\"https://i.redd.it/kqn0jr11em5i1.png\" />",
+            "image": "https://preview.redd.it/kqn0jr11em5i1.png?width=640&crop=smart&auto=webp&s=101e4f4d623f4bf60f69e3ab95e4695a0bd0ad47",
+            "date_published": "2026-12-04T22:44:38+00:00",
+            "authors": [
+                {
+                    "name": "Comfortable_Ear_3765",
+                    "url": "https://www.reddit.com/user/Comfortable_Ear_3765"
+                }
+            ]
+        },
+        {
             "id": "1y4kf71",
             "url": "https://www.reddit.com/r/homeassistant/comments/1y4kf71/tintin/",
             "external_url": "https://i.redd.it/arjl8915ql3i1.jpeg",
@@ -1397,20 +1412,6 @@
                 {
                     "name": "Chemical-Tonight-390",
                     "url": "https://www.reddit.com/user/Chemical-Tonight-390"
-                }
-            ]
-        },
-        {
-            "id": "1l5lzvc",
-            "url": "/r/homeassistant/comments/1l5lzvc/i_recycled_my_iphone_to_make_a_3d_printed_clock/",
-            "external_url": "https://i.redd.it/jxz0r1edli5f1.jpeg",
-            "title": "I recycled my iPhone to make a 3D printed clock that displays a simple dashboard",
-            "content_html": "<p>At that time it displays time, today’s weather and door lock and alarm states. It also shows if plants need to be watered and if it’s garbage and/or recycle day.</p>\n<p>Home modeled and printed stand, with a wireless charger inside. On a Zigbee plug to keep it charged between 25% and 75%.</p>\n<p>I am also waiting for a Zigbee presence sensor to monitor if the screen has to be on or off.</p><div><br></div><img src=\"https://i.redd.it/jxz0r1edli5f1.jpeg\" />",
-            "date_published": "2025-06-07T14:23:05+00:00",
-            "authors": [
-                {
-                    "name": "yozzzzzz",
-                    "url": "https://www.reddit.com/user/yozzzzzz"
                 }
             ]
         }
