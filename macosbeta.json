@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3954r/styles/communityIcon_32i3fcalolc61.png",
     "items": [
         {
+            "id": "1yfam8y",
+            "url": "https://www.reddit.com/r/MacOSBeta/comments/1yfam8y/macos_golden_gate_273_release_candidate_now/",
+            "external_url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/",
+            "title": "macOS Golden Gate 27.3 Release Candidate Now Available for Developers",
+            "content_html": "",
+            "image": "https://external-preview.redd.it/PFamoGK7zit6pD4ymF3g27c_vdnrvnGYrfsvvxwc2BI.jpeg?width=640&crop=smart&auto=webp&s=5d594c22f27f0a9d41609de6a1ada14c28c8e8d0",
+            "date_published": "2026-12-07T18:27:11+00:00",
+            "authors": [
+                {
+                    "name": "jagajazzist",
+                    "url": "https://www.reddit.com/user/jagajazzist"
+                }
+            ]
+        },
+        {
             "id": "1y7qayi",
             "url": "https://www.reddit.com/r/MacOSBeta/comments/1y7qayi/siri_ai_and_apple_intelligence_limits_in_macos/",
             "external_url": "https://www.reddit.com/gallery/1y7qayi",
@@ -1405,20 +1420,6 @@
                 {
                     "name": "jeerobus",
                     "url": "https://www.reddit.com/user/jeerobus"
-                }
-            ]
-        },
-        {
-            "id": "1upgwnn",
-            "url": "/r/MacOSBeta/comments/1upgwnn/macos_27_developer_beta_3_looking_nice/",
-            "external_url": "https://i.redd.it/q9c89iipopbh1.png",
-            "title": "MacOS 27 Developer Beta 3 looking nice",
-            "content_html": "<div><br></div><img src=\"https://i.redd.it/q9c89iipopbh1.png\" />",
-            "date_published": "2026-07-07T01:36:33+00:00",
-            "authors": [
-                {
-                    "name": "Final_Initial",
-                    "url": "https://www.reddit.com/user/Final_Initial"
                 }
             ]
         }
