@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3b9u5/styles/communityIcon_d49a7viby3db1.png",
     "items": [
         {
+            "id": "1yf73lg",
+            "url": "https://www.reddit.com/r/OpenAI/comments/1yf73lg/google_openai_and_anthropic_have_frozen_all/",
+            "external_url": "https://www.reddit.com/gallery/1yf73lg",
+            "title": "Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA",
+            "content_html": "",
+            "image": "https://preview.redd.it/hgasctcbw56i1.png?width=640&crop=smart&auto=webp&s=5ae96ccc0fb725da1ff75a8c96263df08e73d79e",
+            "date_published": "2026-12-07T16:11:59+00:00",
+            "authors": [
+                {
+                    "name": "Puzzleheaded-King584",
+                    "url": "https://www.reddit.com/user/Puzzleheaded-King584"
+                }
+            ]
+        },
+        {
             "id": "1ye8ppv",
             "url": "https://www.reddit.com/r/OpenAI/comments/1ye8ppv/35_years_of_ai_progress/",
             "external_url": "https://v.redd.it/v9ghd89vkx5i1",
@@ -1400,20 +1415,6 @@
                 {
                     "name": "imfrom_mars_",
                     "url": "https://www.reddit.com/user/imfrom_mars_"
-                }
-            ]
-        },
-        {
-            "id": "1nxi053",
-            "url": "/r/OpenAI/comments/1nxi053/sorry_guys/",
-            "external_url": "https://v.redd.it/7bvybae480tf1",
-            "title": "Sorry guys!",
-            "content_html": "",
-            "date_published": "2025-10-04T02:15:47+00:00",
-            "authors": [
-                {
-                    "name": "Fickle_Special90",
-                    "url": "https://www.reddit.com/user/Fickle_Special90"
                 }
             ]
         }
