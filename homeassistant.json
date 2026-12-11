@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3bekp/styles/communityIcon_a1sc94rahuob1.png",
     "items": [
         {
+            "id": "1yia9c3",
+            "url": "https://www.reddit.com/r/homeassistant/comments/1yia9c3/i_can_now_control_my_smart_home_from_the_ingame/",
+            "external_url": "https://v.redd.it/jifi5pcz7x6i1",
+            "title": "I can now control my smart home from the in-game phone in GTA VI",
+            "content_html": "",
+            "image": "https://external-preview.redd.it/aXZmMXo1ZHo3eDZpMUb2cCOZFCVCUJhQqae8IvPGLlR_pbE2Es3RdMsxsLBn.png?width=640&crop=smart&auto=webp&s=be1a55c60f474f3ebbda2513bcf15b9159a124da",
+            "date_published": "2026-12-11T12:24:35+00:00",
+            "authors": [
+                {
+                    "name": "StevenJ95",
+                    "url": "https://www.reddit.com/user/StevenJ95"
+                }
+            ]
+        },
+        {
             "id": "1yd1omv",
             "url": "https://www.reddit.com/r/homeassistant/comments/1yd1omv/careful_what_you_use_ha_to_monitor_it_might_cost/",
             "external_url": "https://i.redd.it/kqn0jr11em5i1.png",
@@ -1398,20 +1413,6 @@
                 {
                     "name": "getridofwires",
                     "url": "https://www.reddit.com/user/getridofwires"
-                }
-            ]
-        },
-        {
-            "id": "1l82yf7",
-            "url": "/r/homeassistant/comments/1l82yf7/who_manufactures_the_sun/",
-            "external_url": "https://i.redd.it/viesuqgqk46f1.jpeg",
-            "title": "Who manufactures the sun?",
-            "content_html": "<p>Kind of a philosophical question I guess </p><div><br></div><img src=\"https://i.redd.it/viesuqgqk46f1.jpeg\" />",
-            "date_published": "2025-06-10T16:18:30+00:00",
-            "authors": [
-                {
-                    "name": "Chemical-Tonight-390",
-                    "url": "https://www.reddit.com/user/Chemical-Tonight-390"
                 }
             ]
         }
