@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_2s4si/styles/communityIcon_7zzxnoasohr61.jpg",
     "items": [
         {
+            "id": "1yj8otg",
+            "url": "https://www.reddit.com/r/shortcuts/comments/1yj8otg/whats_the_simplest_shortcut_you_use_more_often/",
+            "external_url": "https://i.redd.it/auad6xg4w57i1.png",
+            "title": "What’s the simplest shortcut you use more often then you thought?",
+            "content_html": "<p>I feel like there’s a natural progression with Shortcuts. You start off making simple, useful shortcuts, discover what’s possible, spend hours building increasingly complex ones, then eventually find yourself using the simplest ones again.</p><div><br></div><img src=\"https://i.redd.it/auad6xg4w57i1.png\" />",
+            "image": "https://preview.redd.it/auad6xg4w57i1.png?width=640&crop=smart&auto=webp&s=345fac6660f8425919086797629ff332b2f6cf26",
+            "date_published": "2026-12-12T17:14:44+00:00",
+            "authors": [
+                {
+                    "name": "smhppp",
+                    "url": "https://www.reddit.com/user/smhppp"
+                }
+            ]
+        },
+        {
             "id": "1y19hxf",
             "url": "https://www.reddit.com/r/shortcuts/comments/1y19hxf/open_source_apple_shortcuts_launcher_using_a/",
             "external_url": "https://www.reddit.com/gallery/1y19hxf",
@@ -1391,20 +1406,6 @@
                 {
                     "name": "Beautiful_Disk_9646",
                     "url": "https://www.reddit.com/user/Beautiful_Disk_9646"
-                }
-            ]
-        },
-        {
-            "id": "1d7mqyd",
-            "url": "/r/shortcuts/comments/1d7mqyd/optimized_multistop_navigation/",
-            "external_url": "https://i.redd.it/0tx23ywgxg4d1.jpeg",
-            "title": "Optimized multi-stop navigation",
-            "content_html": "<caption>Open: <a href='winstonapp:///r/shortcuts/comments/1d7mqyd/optimized_multistop_navigation/'>Winston</a> | <a href='https://reddit.com/r/shortcuts/comments/1d7mqyd/optimized_multistop_navigation/'>Reddit</a></caption><div><br></div><h1><a href=\"https://routinehub.co/shortcut/18833/\">Navigate multiple destinations in the fastest/shortest order</a></h1>\n<p><em>Drive smart, not hard</em></p>\n<p>Specify three or more locations and this Shortcut will compute the optimal ordering of stops. Can specify locations from a few different sources, including being able to paste in a list of addresses.</p>\n<p>You can specify whether to optimize for travel time, travel distance, or straight line distance. Straight line distance runs faster because it takes a few seconds to compute driving times using maps. You can also retain the input order of the route if desired.</p>\n<p>This is similar to what the <a href=\"https://apps.apple.com/us/app/roadwarrior-route-planner/id959621658\">RoadWarrior</a> app does, but you get it for free as a vanilla shortcut!.</p><div><br></div><img src=\"https://i.redd.it/0tx23ywgxg4d1.jpeg\" />",
-            "date_published": "2024-06-04T02:45:19+00:00",
-            "authors": [
-                {
-                    "name": "twilsonco",
-                    "url": "https://www.reddit.com/user/twilsonco"
                 }
             ]
         }
