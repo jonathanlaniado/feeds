@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3954r/styles/communityIcon_32i3fcalolc61.png",
     "items": [
         {
+            "id": "1ykwqke",
+            "url": "https://www.reddit.com/r/MacOSBeta/comments/1ykwqke/apple_releases_macos_golden_gate_273_new_build/",
+            "external_url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+            "title": "Apple Releases macOS Golden Gate 27.3 (New Build 26C62)",
+            "content_html": "",
+            "image": "https://external-preview.redd.it/PFamoGK7zit6pD4ymF3g27c_vdnrvnGYrfsvvxwc2BI.jpeg?width=640&crop=smart&auto=webp&s=5d594c22f27f0a9d41609de6a1ada14c28c8e8d0",
+            "date_published": "2026-12-14T20:06:28+00:00",
+            "authors": [
+                {
+                    "name": "jagajazzist",
+                    "url": "https://www.reddit.com/user/jagajazzist"
+                }
+            ]
+        },
+        {
             "id": "1yfam8y",
             "url": "https://www.reddit.com/r/MacOSBeta/comments/1yfam8y/macos_golden_gate_273_release_candidate_now/",
             "external_url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/",
@@ -1406,20 +1421,6 @@
                 {
                     "name": "BeastMode149",
                     "url": "https://www.reddit.com/user/BeastMode149"
-                }
-            ]
-        },
-        {
-            "id": "1upnb90",
-            "url": "/r/MacOSBeta/comments/1upnb90/macos_golden_gate_developer_beta_3_feels_like_a/",
-            "external_url": "https://www.reddit.com/r/MacOSBeta/comments/1upnb90/macos_golden_gate_developer_beta_3_feels_like_a/",
-            "title": "macOS Golden Gate Developer Beta 3 feels like a step backwards",
-            "content_html": "<p>I tested macOS Golden Gate Developer Beta 3, and the UI feels noticeably worse than it did before. Apple seems to be reacting to loud feedback from people with very little experience using desktop software, and the result is a system that is harder to read and harder to use.</p>\n<p>In Light Mode, Apple has weakened the contrast of toolbar buttons significantly. They now blend into the background far more than they used to. Meanwhile, the same controls remain clearly visible in Dark Mode. The two themes no longer feel balanced or equally considered.</p>\n<p>Apple also removed the subtle bright edge around windows in Dark Mode. That thin line made the outline of each window much easier to see, especially for people with imperfect eyesight or on darker wallpapers. Without it, windows blend into the desktop and it takes longer to understand where one surface ends.</p>\n<p>The transparent app icons have also become less readable. Their outline details are weaker, so the icons look softer and less distinct in the Dock. Apple appears to be chasing a flatter, lower-contrast look at the expense of clarity.</p>\n<p>The new video wallpapers are another weak point. Many of them look like generic Shutterstock footage with little visual character or composition. On my 6K monitor, they also look extremely poor: low resolution, heavy compression, visible artifacts, and no detail. They are distracting in the worst way because they look expensive at first glance, then immediately fall apart on a high-resolution display.</p>\n<p>Beta 3 left me with a very bad impression. Golden Gate was supposed to improve on Tahoe, where many of these visual issues were already present. Instead, Apple has pushed the system further toward low-contrast decoration and away from the clear, professional desktop interface macOS used to have.</p>\n<p>Apple needs experienced senior interface designers who understand desktop UI, visual hierarchy, accessibility, and high-resolution displays.</p>",
-            "date_published": "2026-07-07T06:55:27+00:00",
-            "authors": [
-                {
-                    "name": "jeerobus",
-                    "url": "https://www.reddit.com/user/jeerobus"
                 }
             ]
         }
