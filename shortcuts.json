@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_2s4si/styles/communityIcon_7zzxnoasohr61.jpg",
     "items": [
         {
+            "id": "1ykyett",
+            "url": "https://www.reddit.com/r/shortcuts/comments/1ykyett/claude_now_lets_you_create_any_ios_widget_how/",
+            "external_url": "https://claude.com/resources/articles/make-widgets",
+            "title": "Claude now lets you create any iOS widget - how will use it with Shortcuts?",
+            "content_html": "<p>This looks like it has some insane possibilities? I haven&#39;t played with it yet, but it sounds like it can be integrated with Shortcuts to do some very powerful things. </p>\n\n<blockquote>\n<p>Make your own phone widgets with Claude</p>\n\n<p>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started</p>\n</blockquote>",
+            "image": "https://external-preview.redd.it/s8jTFYXvmYShrDQ04MlYn75GhcESwRZOOd_QnoZtWMg.png?width=640&crop=smart&auto=webp&s=be1fef332a1e3f3666a6048d69daeb42fcff7309",
+            "date_published": "2026-12-14T21:15:37+00:00",
+            "authors": [
+                {
+                    "name": "new-to-reddit-accoun",
+                    "url": "https://www.reddit.com/user/new-to-reddit-accoun"
+                }
+            ]
+        },
+        {
             "id": "1yj8otg",
             "url": "https://www.reddit.com/r/shortcuts/comments/1yj8otg/whats_the_simplest_shortcut_you_use_more_often/",
             "external_url": "https://i.redd.it/auad6xg4w57i1.png",
@@ -1392,20 +1407,6 @@
                 {
                     "name": "mvan231",
                     "url": "https://www.reddit.com/user/mvan231"
-                }
-            ]
-        },
-        {
-            "id": "1d9u241",
-            "url": "/r/shortcuts/comments/1d9u241/heres_what_my_action_button_does/",
-            "external_url": "https://i.redd.it/h8kpgqpiu05d1.jpeg",
-            "title": "here’s what my action button does",
-            "content_html": "<caption>Open: <a href='winstonapp:///r/shortcuts/comments/1d9u241/heres_what_my_action_button_does/'>Winston</a> | <a href='https://reddit.com/r/shortcuts/comments/1d9u241/heres_what_my_action_button_does/'>Reddit</a></caption><div><br></div><p>hi guys! kinda late but i want to share what i did with my action button. basically i wanted a button that changes based on the situation where I am. So here’s a map of how my action button works based on focus mode (also other parameters like if it’s locked or in which orientation the phone is) It’s easier than you think. \nIf you want to say something that can improve it and help me say it!!\nlet me know what you think guys and If you have any question about it (screen/video), I would love to answer!</p>\n<p>￼</p><div><br></div><img src=\"https://i.redd.it/h8kpgqpiu05d1.jpeg\" />",
-            "date_published": "2024-06-06T21:44:26+00:00",
-            "authors": [
-                {
-                    "name": "Beautiful_Disk_9646",
-                    "url": "https://www.reddit.com/user/Beautiful_Disk_9646"
                 }
             ]
         }
