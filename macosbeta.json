@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_3954r/styles/communityIcon_32i3fcalolc61.png",
     "items": [
         {
+            "id": "1ymkotj",
+            "url": "https://www.reddit.com/r/MacOSBeta/comments/1ymkotj/macos_274_beta_1_sparks_connection_failures_risk/",
+            "external_url": "https://www.ibtimes.co.uk/macos-274-beta-1-sparks-connection-failures-risk-apple-tightens-security-rules-web-servers-1839087",
+            "title": "macOS 27.4 Beta 1 Sparks 'Connection Failures' Risk as Apple Tightens Security Rules for Web Servers",
+            "content_html": "",
+            "image": "https://external-preview.redd.it/0dD2Q-3TyLCbnhexLWDETLrOH9QaPVeyp92Ij9Rbcnc.png?width=640&crop=smart&auto=webp&s=fb3cf7fde4f12989c629b77edb312f022c2b621b",
+            "date_published": "2026-12-16T21:08:05+00:00",
+            "authors": [
+                {
+                    "name": "MortgageSwimming1983",
+                    "url": "https://www.reddit.com/user/MortgageSwimming1983"
+                }
+            ]
+        },
+        {
             "id": "1ykwqke",
             "url": "https://www.reddit.com/r/MacOSBeta/comments/1ykwqke/apple_releases_macos_golden_gate_273_new_build/",
             "external_url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
@@ -1407,20 +1422,6 @@
                 {
                     "name": "Weird_Decision7090",
                     "url": "https://www.reddit.com/user/Weird_Decision7090"
-                }
-            ]
-        },
-        {
-            "id": "1uq6n6q",
-            "url": "/r/MacOSBeta/comments/1uq6n6q/golden_gate_night_wallpaper_looks_fantastic/",
-            "external_url": "https://i.redd.it/jsegqpw08vbh1.png",
-            "title": "Golden Gate Night wallpaper looks fantastic!",
-            "content_html": "<p>New wallpaper in macOS 27 Beta 3</p>\n<hr />\n<p>About my setup:</p>\n<ul>\n<li>\n<p>macOS 27 is running inside Parallels Desktop 26</p>\n</li>\n<li>\n<p>Host OS: macOS Tahoe 26.5.2</p>\n</li>\n<li>\n<p>Host computer: MacBook Pro 16\" - M5 Pro (18C, 20G), 64GB Unified Memory, 2TB SSD</p>\n</li>\n</ul><div><br></div><img src=\"https://i.redd.it/jsegqpw08vbh1.png\" />",
-            "date_published": "2026-07-07T20:14:28+00:00",
-            "authors": [
-                {
-                    "name": "BeastMode149",
-                    "url": "https://www.reddit.com/user/BeastMode149"
                 }
             ]
         }
