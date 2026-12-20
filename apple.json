@@ -8,6 +8,21 @@
     "favicon": "https://styles.redditmedia.com/t5_2qh1f/styles/communityIcon_omsxpmvxkyx11.jpg",
     "items": [
         {
+            "id": "1yp65km",
+            "url": "https://www.reddit.com/r/apple/comments/1yp65km/mkbhd_calls_tim_cook_the_final_boss_of_not/",
+            "external_url": "https://www.macobserver.com/news/mkbhd-calls-tim-cook-the-final-boss-of-not-answering-the-question/",
+            "title": "MKBHD Calls Tim Cook ‘the Final Boss of Not Answering the Question,’ Explains Why He Quit Interviewing Tech CEOs",
+            "content_html": "",
+            "image": "https://external-preview.redd.it/iOzt0b-xJS6OKyot0SHgXdQD_m0aqaHL5kXSaF8CIgU.jpeg?width=640&crop=smart&auto=webp&s=2c2ad57f18c99898053f6668d9470318444cb037",
+            "date_published": "2026-12-20T04:28:52+00:00",
+            "authors": [
+                {
+                    "name": "kazu_qt",
+                    "url": "https://www.reddit.com/user/kazu_qt"
+                }
+            ]
+        },
+        {
             "id": "1ydtith",
             "url": "https://www.reddit.com/r/apple/comments/1ydtith/apple_says_more_than_400000_apps_now_optimized/",
             "external_url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
@@ -1393,20 +1408,6 @@
                 {
                     "name": "iMacmatician",
                     "url": "https://www.reddit.com/user/iMacmatician"
-                }
-            ]
-        },
-        {
-            "id": "1j8trmg",
-            "url": "/r/apple/comments/1j8trmg/macos_154_beta_hides_amount_of_storage_used_by/",
-            "external_url": "https://www.macrumors.com/2025/03/11/macos-15-4-beta-hides-storage-apple-intelligence/",
-            "title": "macOS 15.4 Beta 'Hides' Amount of Storage Used by Apple Intelligence",
-            "content_html": "",
-            "date_published": "2025-03-11T15:43:13+00:00",
-            "authors": [
-                {
-                    "name": "spearson0",
-                    "url": "https://www.reddit.com/user/spearson0"
                 }
             ]
         }
